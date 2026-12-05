@@ -1,0 +1,28 @@
+HybridEdge fact sheet (December 2026)
+
+In short
+HybridEdge is an iPhone app that shows what every drive in a plug-in hybrid really costs. It reads the car's own data through a small Bluetooth OBD reader, prices the electric kilometres with the owner's electricity plan and the petrol kilometres with their fuel receipts, and keeps the whole history on the phone. It is made in Australia by an independent developer who drives a plug-in hybrid.
+
+App: HybridEdge, for iPhone (iOS 26.4 or later), with CarPlay.
+Available: on the App Store in Australia and New Zealand since 31 October 2026.
+Price: $29.99 a year (NZ$29.99 in New Zealand). The first month is free.
+The reader: optional. Any Bluetooth Low Energy OBD-II reader that speaks the ELM327 command set, about $55; the app is tested with the Veepeak OBDCheck BLE+. Without a reader, trips are logged by typing a few figures from the dash.
+Cars: over 100 plug-in hybrids sold in Australia are in the car list, which updates without an app update. Developed and validated on the Denza B5, and tested with owners of Denza, BYD, GWM and Mitsubishi plug-in hybrids. What the reader can read varies by model: where a car doesn't report its battery level, the owner types it from the dash and starts each trip themselves.
+Privacy: no account, no ads and no analytics. Trips, costs and locations stay on the phone, and anything shared is the owner's choice. Privacy policy: https://hybridedge.com.au/privacy
+
+What it does
+Every trip in dollars, split into electricity and petrol, with a combined cost per 100 km.
+Charges priced by the owner's own electricity plan, time-of-use windows and free periods included.
+Petrol priced from fuel receipts, read from a photo of the receipt.
+Auto Drive: with a reader, a trip starts as the car pulls away and saves a few minutes after it parks, once the app has learned the car's battery reading.
+Home charging noticed and logged while the car is parked, with a reader.
+A trip logbook with business and private tags, exported as a CSV with the business-use percentage.
+Live battery, fuel and speed on the phone and in CarPlay.
+
+The screenshots show demo data, not a real owner's trips.
+
+Contact: support@hybridedge.com.au
+Website: https://hybridedge.com.au
+App Store (Australia): https://apps.apple.com/au/app/hybridedge/id6791924413
+App Store (New Zealand): https://apps.apple.com/nz/app/hybridedge/id6791924413
+Facebook: https://www.facebook.com/HybridEdgeApp/
